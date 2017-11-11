@@ -12,7 +12,13 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+PRODUCT_COPY_FILES += \
+    vendor/gapps/lib/libjni_latinimegoogle.so:system/lib/libjni_latinimegoogle.so
+
 ifeq ($(TARGET_ARCH),arm64)
+
+PRODUCT_COPY_FILES += \
+    vendor/gapps/lib64/libjni_latinimegoogle.so:system/lib64/libjni_latinimegoogle.so
 
 PRODUCT_COPY_FILES += \
     vendor/gapps/priv-app/Velvet/lib/arm64/libbrotli.so:system/priv-app/Velvet/lib/arm64/libbrotli.so \
