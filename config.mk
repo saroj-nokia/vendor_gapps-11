@@ -12,6 +12,10 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+ifeq ($(TARGET_ARCH),)
+$(error "GAPPS: TARGET_ARCH is undefined")
+endif
+
 ifneq ($(TARGET_ARCH),arm)
 ifneq ($(TARGET_ARCH),arm64)
 $(error "GAPPS: Only arm and arm64 are allowed")
