@@ -44,7 +44,8 @@ PRODUCT_PACKAGES += \
     PrebuiltDeskClockGoogle \
     talkback \
     CalculatorGooglePrebuilt \
-    LatinIMEGooglePrebuilt
+    LatinIMEGooglePrebuilt \
+    PrebuiltGmsCoreInstantApps
 
 # /framework
 PRODUCT_PACKAGES += \
