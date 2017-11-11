@@ -67,12 +67,6 @@ PRODUCT_PACKAGES += \
     GoogleServicesFramework \
     Phonesky \
     PrebuiltGmsCore \
-    DynamiteLoader.apk \
-    DynamiteModulesA \
-    DynamiteModulesB \
-    DynamiteModulesC \
-    DynamiteModulesD \
-    GoogleCertificates \
     SetupWizard \
     Velvet \
     GoogleContacts
