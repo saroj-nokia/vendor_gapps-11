@@ -40,18 +40,22 @@ PRODUCT_COPY_FILES += \
 
 endif
 
+ifeq ($(IS_PHONE),true)
+PRODUCT_COPY_FILES += \
+    vendor/gapps/etc/permissions/com.google.android.dialer.support.xml:system/etc/permissions/com.google.android.dialer.support.xml \
+    vendor/gapps/etc/sysconfig/dialer_experience.xml:system/etc/sysconfig/dialer_experience.xml
+endif
+
 PRODUCT_COPY_FILES += \
     vendor/gapps/etc/permissions/com.google.android.camera.experimental2016.xml:system/etc/permissions/com.google.android.camera.experimental2016.xml \
     vendor/gapps/etc/permissions/com.google.widevine.software.drm.xml:system/etc/permissions/com.google.widevine.software.drm.xml \
     vendor/gapps/etc/permissions/com.google.android.maps.xml:system/etc/permissions/com.google.android.maps.xml \
     vendor/gapps/etc/permissions/com.google.android.media.effects.xml:system/etc/permissions/com.google.android.media.effects.xml \
     vendor/gapps/etc/permissions/privapp-permissions-google.xml:system/etc/permissions/privapp-permissions-google.xml \
-    vendor/gapps/etc/permissions/com.google.android.dialer.support.xml:system/etc/permissions/com.google.android.dialer.support.xml \
     vendor/gapps/etc/preferred-apps/google.xml:system/etc/preferred-apps/google.xml \
     vendor/gapps/etc/sysconfig/google.xml:system/etc/sysconfig/google.xml \
     vendor/gapps/etc/sysconfig/google_build.xml:system/etc/sysconfig/google_build.xml \
     vendor/gapps/etc/sysconfig/google_vr_build.xml:system/etc/sysconfig/google_vr_build.xml \
-    vendor/gapps/etc/sysconfig/dialer_experience.xml:system/etc/sysconfig/dialer_experience.xml \
     vendor/gapps/etc/sysconfig/nexus.xml:system/etc/sysconfig/nexus.xml \
     vendor/gapps/usr/srec/en-US/am_phonemes.syms:system/usr/srec/en-US/am_phonemes.syms \
     vendor/gapps/usr/srec/en-US/app_bias.fst:system/usr/srec/en-US/app_bias.fst \

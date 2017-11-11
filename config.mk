@@ -25,6 +25,13 @@ $(call inherit-product, vendor/gapps/common-blobs.mk)
 PRODUCT_PACKAGE_OVERLAYS += \
     vendor/gapps/overlay/
 
+ifeq ($(IS_PHONE),true)
+PRODUCT_PACKAGES += \
+    PrebuiltBugle \
+    GoogleDialer \
+    com.google.android.dialer.support
+endif
+
 # /app
 PRODUCT_PACKAGES += \
     CalendarGooglePrebuilt \
@@ -36,8 +43,6 @@ PRODUCT_PACKAGES += \
     Photos \
     PrebuiltDeskClockGoogle \
     talkback \
-    PrebuiltBugle\
-    GoogleDialer \
     CalculatorGooglePrebuilt \
     LatinIMEGooglePrebuilt
 
@@ -46,8 +51,7 @@ PRODUCT_PACKAGES += \
     com.google.android.camera.experimental2016 \
     com.google.android.maps \
     com.google.widevine.software.drm \
-    com.google.android.media.effects \
-    com.google.android.dialer.support
+    com.google.android.media.effects
 
 # /priv-app
 PRODUCT_PACKAGES += \
