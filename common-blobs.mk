@@ -42,7 +42,7 @@ PRODUCT_COPY_FILES += \
     vendor/gapps/lib/libfacenet.so:system/lib/libfacenet.so \
     vendor/gapps/lib/libfrsdk.so:system/lib/libfrsdk.so \
     vendor/gapps/lib/libfilterpack_facedetect.so:system/lib/libfilterpack_facedetect.so \
-    vendor/gapps/lib/libprotobuf-cpp-shit.so:system/lib/libprotobuf-cpp-shit.so
+    vendor/gapps/vendor/lib/libprotobuf-cpp-shit.so:system/vendor/lib/libprotobuf-cpp-shit.so
 
 endif
 
