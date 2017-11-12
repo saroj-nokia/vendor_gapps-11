@@ -43,7 +43,6 @@ PRODUCT_PACKAGES += \
     FaceLock \
     GoogleContactsSyncAdapter \
     GoogleTTS \
-    GoogleVrCore \
     Photos \
     PrebuiltDeskClockGoogle \
     talkback \
