@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Copyright (C) 2016 The Android Open Source Project
+<!-- Copyright (C) 2015 The Android Open Source Project
 
      Licensed under the Apache License, Version 2.0 (the "License");
      you may not use this file except in compliance with the License.
@@ -14,13 +14,7 @@
      limitations under the License.
 -->
 
-<!-- These are configurations that must exist on Google's Nexus and GPe devices supporting VR. -->
+<!-- The OMA DM service must be whitelisted so they are always able to run. -->
 <config>
-
-    <!-- These are the packages that are enabled by default as VR mode listeners -->
-    <default-enabled-vr-app package="com.google.vr.vrcore"
-        class="com.google.vr.vrcore.common.VrCoreListenerService" />
-
+    <allow-in-power-save package="com.android.omadm.service" />
 </config>
-
-
