@@ -22,6 +22,14 @@ $(error "GAPPS: Only arm and arm64 are allowed")
 endif
 endif
 
+ifeq ($(TARGET_DENSITY),)
+$(error "GAPPS: TARGET_DENSITY is undefined")
+endif
+
+ifeq ($(filter ldpi mdpi hdpi xhdpi xxhdpi xxxhdpi,$(TARGET_DENSITY)),)
+$(error "GAPPS: $(TARGET_DENSITY) isn't valid TARGET_DENSITY")
+endif
+
 #inherit common gapps
 $(call inherit-product, vendor/gapps/common-blobs.mk)
 
@@ -48,7 +56,9 @@ PRODUCT_PACKAGES += \
     talkback \
     CalculatorGooglePrebuilt \
     LatinIMEGooglePrebuilt \
-    PrebuiltGmsCoreInstantApps
+    PrebuiltGmsCoreInstantApps \
+    GoogleCalendarSyncAdapter \
+    GoogleExtShared
 
 # /framework
 PRODUCT_PACKAGES += \
@@ -72,7 +82,8 @@ PRODUCT_PACKAGES += \
     PrebuiltGmsCore \
     SetupWizard \
     Velvet \
-    GoogleContacts
+    GoogleContacts \
+    GoogleExtServices
 
 # /symlinks
 PRODUCT_PACKAGES += \

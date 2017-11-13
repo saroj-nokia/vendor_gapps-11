@@ -72,7 +72,11 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := GoogleContacts
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := GoogleContacts/GoogleContacts.apk
+ifneq ($(wildcard $(LOCAL_PATH)/GoogleContacts/$(TARGET_DENSITY)/GoogleContacts.apk),)
+LOCAL_SRC_FILES := GoogleContacts/$(TARGET_DENSITY)/GoogleContacts.apk
+else
+LOCAL_SRC_FILES := GoogleContacts/nodpi/GoogleContacts.apk
+endif
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
 LOCAL_OVERRIDES_PACKAGES := Contacts
@@ -84,10 +88,25 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := GoogleDialer
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := GoogleDialer/$(TARGET_ARCH)/GoogleDialer.apk
+ifneq ($(wildcard $(LOCAL_PATH)/GoogleDialer/$(TARGET_ARCH)/$(TARGET_DENSITY)/GoogleDialer.apk),)
+LOCAL_SRC_FILES := GoogleDialer/$(TARGET_ARCH)/$(TARGET_DENSITY)/GoogleDialer.apk
+else
+LOCAL_SRC_FILES := GoogleDialer/$(TARGET_ARCH)/nodpi/GoogleDialer.apk
+endif
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
 LOCAL_OVERRIDES_PACKAGES := Dialer
+LOCAL_PRIVILEGED_MODULE := true
+LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
+LOCAL_DEX_PREOPT := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := GoogleExtServices
+LOCAL_MODULE_TAGS := optional
+LOCAL_SRC_FILES := GoogleExtServices/GoogleExtServices.apk
+LOCAL_CERTIFICATE := PRESIGNED
+LOCAL_MODULE_CLASS := APPS
 LOCAL_PRIVILEGED_MODULE := true
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 LOCAL_DEX_PREOPT := false
@@ -187,7 +206,11 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := Velvet
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := Velvet/$(TARGET_ARCH)/Velvet.apk
+ifneq ($(wildcard $(LOCAL_PATH)/Velvet/$(TARGET_ARCH)/$(TARGET_DENSITY)/Velvet.apk),)
+LOCAL_SRC_FILES := Velvet/$(TARGET_ARCH)/$(TARGET_DENSITY)/Velvet.apk
+else
+LOCAL_SRC_FILES := Velvet/$(TARGET_ARCH)/nodpi/Velvet.apk
+endif
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
 LOCAL_PRIVILEGED_MODULE := true

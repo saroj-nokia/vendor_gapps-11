@@ -69,9 +69,29 @@ LOCAL_DEX_PREOPT := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := GoogleCalendarSyncAdapter
+LOCAL_MODULE_TAGS := optional
+LOCAL_SRC_FILES := GoogleCalendarSyncAdapter/GoogleCalendarSyncAdapter.apk
+LOCAL_CERTIFICATE := PRESIGNED
+LOCAL_MODULE_CLASS := APPS
+LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
+LOCAL_DEX_PREOPT := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := GoogleContactsSyncAdapter
 LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := GoogleContactsSyncAdapter/GoogleContactsSyncAdapter.apk
+LOCAL_CERTIFICATE := PRESIGNED
+LOCAL_MODULE_CLASS := APPS
+LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
+LOCAL_DEX_PREOPT := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := GoogleExtShared
+LOCAL_MODULE_TAGS := optional
+LOCAL_SRC_FILES := GoogleExtShared/GoogleExtShared.apk
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
@@ -102,7 +122,11 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := Photos
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := Photos/$(TARGET_ARCH)/Photos.apk
+ifneq ($(wildcard $(LOCAL_PATH)/Photos/$(TARGET_ARCH)/$(TARGET_DENSITY)/Photos.apk),)
+LOCAL_SRC_FILES := Photos/$(TARGET_ARCH)/$(TARGET_DENSITY)/Photos.apk
+else
+LOCAL_SRC_FILES := Photos/$(TARGET_ARCH)/nodpi/Photos.apk
+endif
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
 LOCAL_OVERRIDES_PACKAGES := Gallery2
@@ -113,7 +137,11 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := PrebuiltBugle
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := PrebuiltBugle/$(TARGET_ARCH)/PrebuiltBugle.apk
+ifneq ($(wildcard $(LOCAL_PATH)/PrebuiltBugle/$(TARGET_ARCH)/$(TARGET_DENSITY)/PrebuiltBugle.apk),)
+LOCAL_SRC_FILES := PrebuiltBugle/$(TARGET_ARCH)/$(TARGET_DENSITY)/PrebuiltBugle.apk
+else
+LOCAL_SRC_FILES := PrebuiltBugle/$(TARGET_ARCH)/nodpi/PrebuiltBugle.apk
+endif
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
 LOCAL_OVERRIDES_PACKAGES := messaging

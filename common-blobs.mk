@@ -21,17 +21,6 @@ PRODUCT_COPY_FILES += \
     vendor/gapps/lib64/libjni_latinimegoogle.so:system/lib64/libjni_latinimegoogle.so
 
 PRODUCT_COPY_FILES += \
-    vendor/gapps/priv-app/Velvet/lib/arm64/libbrotli.so:system/priv-app/Velvet/lib/arm64/libbrotli.so \
-    vendor/gapps/priv-app/Velvet/lib/arm64/libccl.so:system/priv-app/Velvet/lib/arm64/libccl.so \
-    vendor/gapps/priv-app/Velvet/lib/arm64/libcronet.59.0.3071.25.so:system/priv-app/Velvet/lib/arm64/libcronet.59.0.3071.25.so \
-    vendor/gapps/priv-app/Velvet/lib/arm64/libframesequence.so:system/priv-app/Velvet/lib/arm64/libframesequence.so \
-    vendor/gapps/priv-app/Velvet/lib/arm64/libgoogle_speech_jni.so:system/priv-app/Velvet/lib/arm64/libgoogle_speech_jni.so \
-    vendor/gapps/priv-app/Velvet/lib/arm64/libgoogle_speech_micro_jni.so:system/priv-app/Velvet/lib/arm64/libgoogle_speech_micro_jni.so \
-    vendor/gapps/priv-app/Velvet/lib/arm64/libnativecrashreporter.so:system/priv-app/Velvet/lib/arm64/libnativecrashreporter.so \
-    vendor/gapps/priv-app/Velvet/lib/arm64/liboffline_actions_jni.so:system/priv-app/Velvet/lib/arm64/liboffline_actions_jni.so \
-    vendor/gapps/priv-app/Velvet/lib/arm64/libthird_party_brotli_dec_jni.so:system/priv-app/Velvet/lib/arm64/libthird_party_brotli_dec_jni.so
-
-PRODUCT_COPY_FILES += \
     vendor/gapps/lib64/libfacenet.so:system/lib64/libfacenet.so \
     vendor/gapps/lib64/libfrsdk.so:system/lib64/libfrsdk.so \
     vendor/gapps/lib64/libfilterpack_facedetect.so:system/lib64/libfilterpack_facedetect.so
@@ -59,7 +48,7 @@ PRODUCT_COPY_FILES += \
     vendor/gapps/etc/permissions/com.google.android.media.effects.xml:system/etc/permissions/com.google.android.media.effects.xml \
     vendor/gapps/etc/permissions/privapp-permissions-google.xml:system/etc/permissions/privapp-permissions-google.xml \
     vendor/gapps/etc/default-permissions/default-permissions.xml:system/etc/default-permissions/default-permissions.xml \
-    vendor/gapps/etc/default-permissions/opengapps-permissions.xml:system/etc/default-permissions/opengapps-permissions.xml \
+    vendor/gapps/etc/sysconfig/marlin_common.xml:system/etc/sysconfig/marlin_common.xml \
     vendor/gapps/etc/sysconfig/framework-sysconfig.xml:system/etc/sysconfig/framework-sysconfig.xml \
     vendor/gapps/etc/sysconfig/whitelist_com.android.omadm.service.xml:system/etc/sysconfig/whitelist_com.android.omadm.service.xml \
     vendor/gapps/etc/preferred-apps/google.xml:system/etc/preferred-apps/google.xml \
