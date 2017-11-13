@@ -60,7 +60,7 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := GoogleCamera
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := GoogleCamera/$(TARGET_ARCH)/GoogleCamera.apk
+LOCAL_SRC_FILES := GoogleCamera/GoogleCamera.apk
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
 LOCAL_OVERRIDES_PACKAGES := Camera2
