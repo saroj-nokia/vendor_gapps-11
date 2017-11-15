@@ -56,7 +56,6 @@ PRODUCT_PACKAGES += \
     talkback \
     CalculatorGooglePrebuilt \
     LatinIMEGooglePrebuilt \
-    PrebuiltGmsCoreInstantApps \
     GoogleCalendarSyncAdapter \
     GoogleExtShared
 
