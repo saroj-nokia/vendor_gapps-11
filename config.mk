@@ -61,7 +61,7 @@ PRODUCT_PACKAGES += \
 
 # /framework
 PRODUCT_PACKAGES += \
-    com.google.android.camera.experimental2016 \
+    com.google.android.camera.experimental2017 \
     com.google.android.maps \
     com.google.widevine.software.drm \
     com.google.android.media.effects
