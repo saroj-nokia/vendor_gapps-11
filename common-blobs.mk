@@ -1,4 +1,8 @@
+ifeq ($(TARGET_MINIMAL_APPS),true)
+PRODUCT_COPY_FILES += $(call find-copy-subdir-files,*,vendor/gapps/lib_old,system/lib)
+else
 PRODUCT_COPY_FILES += $(call find-copy-subdir-files,*,vendor/gapps/lib,system/lib)
+endif
 ifeq ($(TARGET_GAPPS_ARCH),arm64)
 PRODUCT_COPY_FILES += $(call find-copy-subdir-files,*,vendor/gapps/lib64,system/lib64)
 endif
